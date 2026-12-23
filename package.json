@@ -1,6 +1,7 @@
 {
   "name": "nuxt-app",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -10,12 +11,21 @@
     "test": "vitest run",
     "coverage": "vitest run --coverage"
   },
+  "dependencies": {
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
+  },
   "devDependencies": {
-    "@vitest/coverage-c8": "0.29.7",
-    "@vue/test-utils": "2.3.2",
-    "jsdom": "21.1.1",
-    "nuxt": "^3.3.2",
-    "unplugin-auto-import": "0.15.2",
-    "vitest": "0.29.7"
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "jsdom": "^27.4.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.22",
+    "tar": "^8.1.12"
   }
 }
